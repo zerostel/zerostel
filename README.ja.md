@@ -19,6 +19,8 @@ AI エージェントのためのゼロトラスト：壊すものと想定し�
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 ![Runtime dependencies: 0](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
 
+[![zerostel/zerostel MCP server](https://glama.ai/mcp/servers/zerostel/zerostel/badges/score.svg)](https://glama.ai/mcp/servers/zerostel/zerostel)
+
 </div>
 
 <p align="center"><img src="docs/assets/demo.gif" alt="npx zerostel demo：エージェントが rm -rf で src/legacy を削除してテストが失敗し、npx zerostel checks でテストが以前は通っていてその後失敗していることを確認、npx zerostel undo で元に戻す" width="800"></p>

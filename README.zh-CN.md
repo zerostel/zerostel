@@ -19,6 +19,8 @@ AI 编程 agent 的行车记录仪加时光机：每一步都有记录，测试�
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 ![Runtime dependencies: 0](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
 
+[![zerostel/zerostel MCP server](https://glama.ai/mcp/servers/zerostel/zerostel/badges/score.svg)](https://glama.ai/mcp/servers/zerostel/zerostel)
+
 </div>
 
 <p align="center"><img src="docs/assets/demo.gif" alt="npx zerostel demo：agent 用 rm -rf 删掉 src/legacy、测试失败；npx zerostel checks 显示测试先前通过、之后一直失败；npx zerostel undo 把文件找回来" width="800"></p>
